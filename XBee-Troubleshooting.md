@@ -1,4 +1,3 @@
-# XBee Radio Troubleshooting
 
 We have a specific format for this page. It goes like this
 
